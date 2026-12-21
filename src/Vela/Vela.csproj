@@ -42,9 +42,9 @@
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" Version="5.9.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.Workspaces.MSBuild" Version="5.9.0" />
     <PackageReference Include="Microsoft.CodeAnalysis.VisualBasic.Workspaces" Version="5.9.0" />
-    <PackageReference Include="System.CommandLine" Version="2.0.12" />
-    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.12" />
-    <PackageReference Include="Google.Protobuf" Version="3.36.2" />
+    <PackageReference Include="System.CommandLine" Version="3.0.1" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.1" />
+    <PackageReference Include="Google.Protobuf" Version="3.37.1" />
 
     <!-- The direct SQLitePCLRaw.bundle_e_sqlite3 pin that used to sit here is GONE,
          18 Sep 2026, and its own comment said when to drop it: it was here because
@@ -74,7 +74,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Grpc.Tools" Version="2.84.0" PrivateAssets="all" />
+    <PackageReference Include="Grpc.Tools" Version="2.86.0" PrivateAssets="all" />
     <Protobuf Include="Scip/scip.proto" GrpcServices="None" />
   </ItemGroup>
 
